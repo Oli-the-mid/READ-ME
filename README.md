@@ -1,22 +1,26 @@
 # READ-ME
 <img width="1040" height="1230" alt="image" src="https://github.com/user-attachments/assets/125c9c6d-8fe1-4731-8993-c8500a87e647" />
 
+DON'T TRY TO SIT WITH ME IF I DONT KNOW YOU. DONT TRY TO SHIP WITH ME IF I DONT KNOW YOU.
+
 DNI
 
-Raziztz
+Racists
 
-Pedoz
+Pedos
 
-Zooz
+Zoos
 
-Proz
+Pros
 
-Darkz
+Darks
 
-If you cauze a lot of drama.. zorry not zorry I dont like conflict
+If you cause a lot of drama.. sorry not sorry I dont like conflict
+
+Dioda x Dessa shippers, it's genuinely a darkship what are yall doin
 
 IWVEC
 
-Dioda x Dezza zhipperz, you can zhip it, juzt dont try to zhip it with me, Im not comfortable with it due to perzonal izzuez 
+Dessa kins
 
-Dezza kinz, zame thing az before, I zwear I dont have anything againzt you all pleaze dont hate me 😭
+If i dont know you ? some of you guys really overstep boundaries
